@@ -50,7 +50,7 @@ nav a {
 
 .card {
     flex: 1;
-    background: white;
+    background: rgb(181, 39, 39);
     padding: 30px;
     border-radius: 10px;
     text-align: center;
