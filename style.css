@@ -50,7 +50,7 @@ nav a {
 
 .card {
     flex: 1;
-    background: white;
+    background: rgb(181, 39, 39);
     padding: 30px;
     border-radius: 1px;
     text-align: center;
@@ -61,7 +61,7 @@ nav a {
 /* Footer */
 footer {
     background: #1a73e8;
-    color: rgb(112, 32, 32);
+    color: rgb(155, 26, 26);
     text-align: center;
     padding: 15px;
     margin-top: 40px;
